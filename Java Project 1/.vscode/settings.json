@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": ["lib/**/*.jar"],
+    "code-runner.fileDirectoryAsCwd": false,
+    "code-runner.executorMap": {
+        "java": "cd $workspaceRoot && javac -cp \"lib/*\" -d bin src/*.java && java -cp \"bin;lib/*\" Main"
+    }
+}
