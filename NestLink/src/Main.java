@@ -140,6 +140,7 @@ public class Main {
             }
             if (choice == 13) {
                 printProfile(account);
+                pause(scanner);
                 continue;
             }
             if (choice == 14) {
@@ -226,6 +227,11 @@ public class Main {
         System.out.println("Name: " + account.getFullName());
         System.out.println("House: " + account.getHouseNumber());
         System.out.println("Mobile: " + account.getMobile());
+    }
+
+    private static void pause(Scanner scanner) {
+        System.out.print("\nPress Enter to go back to the menu...");
+        if (scanner.hasNextLine()) scanner.nextLine();
     }
 
     private static String getGroupName(int choice) {
